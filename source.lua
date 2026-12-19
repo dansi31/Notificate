@@ -1,5 +1,5 @@
-local VERS = "1.4.1"
-local Link = "https://gist.githubusercontent.com/dansi31/45690d009730a61a309b86f81b0502dc/raw/943e9cd9822f82475f901e9f918d31b89389c1a3/gistfile1.txt"
+local VERS = "1.4.2"
+local Link = "https://gist.githubusercontent.com/dansi31/45690d009730a61a309b86f81b0502dc/raw/3e89278c713b7d0aa5e074b63d22b402f1fa1cbe/gistfile1.txt"
 
 return function(v, z, x, c)
 	local Num = v ~= nil and 5 or 0.01
